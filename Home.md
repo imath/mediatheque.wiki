@@ -1,4 +1,6 @@
-Welcome to the MediaThèque wiki!
+_An alternative Media Management for WordPress._
+
+MediaThèque enjoys the **WordPress Rest API** and the **content endpoints** to power a complementary Media Library every user can use.
 
 ## Français 🇫🇷 
 

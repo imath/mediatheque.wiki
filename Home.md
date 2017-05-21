@@ -8,3 +8,4 @@ Mon [site personnel](https://imathi.eu/tag/mediatheque/) vous propose de nombreu
 
 * [Summary](https://github.com/imath/mediatheque/wiki/Summary)
 * [Installation](https://github.com/imath/mediatheque/wiki/Installation)
+* [Multisite](https://github.com/imath/mediatheque/wiki/Multisite)

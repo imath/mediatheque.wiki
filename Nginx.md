@@ -1,0 +1,3 @@
+If your WordPress is on a Nginx server, you'll need to edit your server config to make sure the private user media will only be viewable by logged in users. To get the specific code to add, you simply need to go into the MediaThèque (or MediaBrary) Settings administration screen. At the bottom of this screen, you'll find the code to add as shown below:
+
+![Nginx servers](https://c1.staticflickr.com/5/4169/34804820705_8202ef392a_o.png)

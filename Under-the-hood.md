@@ -23,3 +23,12 @@ There is two different interfaces (well 3 if we consider the optional Avatar UI)
 * The views added to the WordPress Media Editor.
 
 For both UIs, MediaThèque is using external libraries (but always included natively in WordPress) [Plupload](http://www.plupload.com/), [Backbone](http://backbonejs.org/), [Underscore](http://underscorejs.org/) & [jQuery](https://jquery.com/). It's also using the [WordPress Backbone JavaScript client](https://developer.wordpress.org/rest-api/using-the-rest-api/backbone-javascript-client/).
+
+## WordPress Embeds to manage inserted User Media display.
+
+The WordPress [Embeds feature](https://make.wordpress.org/core/2015/10/28/new-embeds-feature-in-wordpress-4-4/) was introduced in version 4.4. Unlike the native WordPress Media Library which directly includes uploaded Media URLs and a bunch of HTML markup into the Post/Page or any other post type's content, MediaThèque is simply inserting the User Media permalink (with an `attach` query argument set to `true`) and extends the WordPress Embeds feature to render the HTML markup for this inserted media during the page display.
+
+Doing so has 2 advantages:
+
+* it prevents "vanished" media to leave a "shadow footprint" into your content, "vanished" User Media are simply not displayed at all.
+* it allowes the User Media to be stored in any directory. As it's very easy to edit a User Media parent's directory thanks to the Drag & Drop MediaThèque UI feature, it's a very important point.

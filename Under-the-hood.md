@@ -22,4 +22,4 @@ There is two different interfaces (well 3 if we consider the optional Avatar UI)
 * The MediaThèque (or MediaBrary) UI.
 * The views added to the WordPress Media Editor.
 
-For both UIs, MediaThèque is using external libraries (but always included natively in WordPress) [Plupload](http://www.plupload.com/), [Backbone](http://backbonejs.org/), [Underscore](http://underscorejs.org/) & jQuery. It's also using the [generic Backbone JavaScript client](https://developer.wordpress.org/rest-api/using-the-rest-api/backbone-javascript-client/).
+For both UIs, MediaThèque is using external libraries (but always included natively in WordPress) [Plupload](http://www.plupload.com/), [Backbone](http://backbonejs.org/), [Underscore](http://underscorejs.org/) & [jQuery](https://jquery.com/). It's also using the [WordPress Backbone JavaScript client](https://developer.wordpress.org/rest-api/using-the-rest-api/backbone-javascript-client/).

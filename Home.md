@@ -9,6 +9,7 @@ MediaThèque enjoys the **WordPress Rest API** and the **content endpoints** to 
 * [Multisite](https://github.com/imath/mediatheque/wiki/Multisite)
 * [Nginx](https://github.com/imath/mediatheque/wiki/Nginx)
 * [Under the hood](https://github.com/imath/mediatheque/wiki/Under-the-hood)
+* [Using MediaThèque from your plugin](https://github.com/imath/mediatheque/wiki/Using-MediaThèque-from-your-plugin)
 
 ## Français 🇫🇷 
 
